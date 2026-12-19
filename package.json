@@ -1,0 +1,9 @@
+{
+  "name": "agentaudit-demo",
+  "version": "1.0.0",
+  "private": false,
+  "description": "Minimal Node.js project for AgentAudit GitHub integration testing",
+  "scripts": {
+    "test": "node --test"
+  }
+}
