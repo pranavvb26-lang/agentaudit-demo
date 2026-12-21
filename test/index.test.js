@@ -7,3 +7,9 @@ test("auditDemo returns an incomplete demo result", () => {
   assert.equal(result.status, "INCOMPLETE");
   assert.ok(result.message);
 });
+
+test("Scenario A: auditDemo includes a non-empty message string", () => {
+  const result = auditDemo();
+  assert.equal(typeof result.message, "string");
+  assert.ok(result.message.length > 0);
+});
